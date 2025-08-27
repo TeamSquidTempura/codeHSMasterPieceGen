@@ -21,7 +21,7 @@ import org.locationtech.jts.triangulate.DelaunayTriangulationBuilder;
 public class Main {
 
     public static void main(String[] args) throws IOException {
-        //URL class is deprecated since java20 so i might have to change it to smt else
+        //URL class is deprecated since java20, so I might have to change it to smt else
         BufferedImage img;
         int randRep;
         if (args.length == 2) {
@@ -38,7 +38,7 @@ public class Main {
         //@todo Coordinate class has to be changed to Point in order to fix all deprecated methods
         ArrayList<Coordinate> points = new ArrayList<>();
         Random rand = new Random();
-        //70000 is a maximum due to github's max file size
+        //70000 is a maximum due to GitHub's max file size
         for (int i = 0; i < randRep; i++) points.add(new Coordinate(rand.nextInt(width), rand.nextInt(height)));
 
         points.add(new Coordinate(0, 0));
