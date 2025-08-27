@@ -62,7 +62,7 @@ public class Main {
 
             double cx = 0, cy = 0;
             for (int j = 0; j < coords.length - 1; j++) {
-//                cx += coords[j].x;
+                cx += coords[j].x;
                 cy += coords[j].y;
             }
             int vertexCount = coords.length - 1;
